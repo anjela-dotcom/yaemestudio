@@ -125,7 +125,10 @@ footer p{max-width:60ch}footer p+p{margin-top:12px}
 <footer><div class="w">
 <div><img src="img/yaeme-blanco.svg" alt="yaeme" width="190" height="52"><p>© 2026 Yaeme Studio</p></div>
 <div id="privacidad"><h3 data-t="h5">Privacidad</h3>
-<p data-t="p5">Esta web no usa cookies, no lleva publicidad ni mide tus visitas. Solo recuerda en tu navegador el idioma que eliges. El proveedor que la aloja, GitHub Pages, puede registrar la dirección IP. Si nos escribes, usamos tu correo solo para responderte.</p>
+<!-- cookies.js enseña el segundo texto en lugar del primero cuando tiene código de medición -->
+<p data-t="p5" data-sin-medida>Esta web no usa cookies, no lleva publicidad ni mide tus visitas. Solo recuerda en tu navegador el idioma que eliges. El proveedor que la aloja, GitHub Pages, puede registrar la dirección IP. Si nos escribes, usamos tu correo solo para responderte.</p>
+<p data-t="p7" data-con-medida hidden>Esta web no lleva publicidad. Solo si aceptas, usa cookies de Google Analytics para contar las visitas. También recuerda en tu navegador el idioma que eliges. El proveedor que la aloja, GitHub Pages, puede registrar la dirección IP. Si nos escribes, usamos tu correo solo para responderte.</p>
+<p><button type="button" data-cookies hidden>Cookies</button></p>
 <p><a href="https://anagrusatomus-vale.github.io/vale/privacidad.html" data-t="p6">Política de privacidad de Vale!</a></p></div>
 </div></footer>
 
@@ -136,13 +139,13 @@ en:{n2:"Contact",h1:"Simple apps for the people you live with",p1:"We are Yaeme 
 v1:"Your free time counts. So does theirs.",v2:"You go to the gym and your partner earns points towards their next plan. You ask for your time, they say yes with one tap and the dial shows whose turn it is. It also works for families and shared flats.",
 c1:"Free",c2:"No sign-up",c3:"Spanish, English and French",b2:"Discover Vale!",v3:"Coming soon to Google Play and the App Store.",
 h4:"Write to us",p4:"With questions, ideas, app problems, or to ask us to delete your data.",h5:"Privacy",
-p5:"This website uses no cookies, carries no advertising and does not track visits. It only remembers the language you choose, in your browser. The provider that hosts it, GitHub Pages, may log IP addresses. If you write to us, we use your email only to reply.",p6:"Vale! privacy policy",
+p5:"This website uses no cookies, carries no advertising and does not track visits. It only remembers the language you choose, in your browser. The provider that hosts it, GitHub Pages, may log IP addresses. If you write to us, we use your email only to reply.",p7:"This website carries no advertising. Only if you accept, it uses Google Analytics cookies to count visits. It also remembers the language you choose, in your browser. The provider that hosts it, GitHub Pages, may log IP addresses. If you write to us, we use your email only to reply.",p6:"Vale! privacy policy",
 a1:"Vale! screen with a couple's points dial",a2:"Screen for choosing what to spend points on",a3:"Screen for answering a request"},
 fr:{n2:"Contact",h1:"Des applis simples pour ceux qui vivent avec vous",p1:"Nous sommes Yaeme Studio. Nous créons de petites applis qui se comprennent tout de suite et s'utilisent à plusieurs.",b1:"Voir Vale!",
 v1:"Votre temps libre compte. Le sien aussi.",v2:"Vous allez à la salle de sport et votre moitié gagne des points pour sa prochaine sortie. Vous demandez votre moment, l'autre accepte d'un geste et le cadran indique à qui le tour. Fonctionne aussi en famille et en colocation.",
 c1:"Gratuit",c2:"Sans inscription",c3:"Espagnol, anglais et français",b2:"Découvrir Vale!",v3:"Bientôt sur Google Play et l'App Store.",
 h4:"Écrivez-nous",p4:"Pour une question, une idée, un souci avec l'appli ou pour faire supprimer vos données.",h5:"Confidentialité",
-p5:"Ce site n'utilise pas de cookies, n'affiche pas de publicité et ne mesure pas vos visites. Il retient seulement, dans votre navigateur, la langue choisie. L'hébergeur, GitHub Pages, peut enregistrer l'adresse IP. Si vous nous écrivez, votre e-mail ne sert qu'à vous répondre.",p6:"Politique de confidentialité de Vale!",
+p5:"Ce site n'utilise pas de cookies, n'affiche pas de publicité et ne mesure pas vos visites. Il retient seulement, dans votre navigateur, la langue choisie. L'hébergeur, GitHub Pages, peut enregistrer l'adresse IP. Si vous nous écrivez, votre e-mail ne sert qu'à vous répondre.",p7:"Ce site n'affiche pas de publicité. Uniquement si vous acceptez, il utilise des cookies de Google Analytics pour compter les visites. Il retient aussi, dans votre navigateur, la langue choisie. L'hébergeur, GitHub Pages, peut enregistrer l'adresse IP. Si vous nous écrivez, votre e-mail ne sert qu'à vous répondre.",p6:"Politique de confidentialité de Vale!",
 a1:"Écran de Vale! avec le cadran de points d'un couple",a2:"Écran pour choisir comment dépenser les points",a3:"Écran pour répondre à une demande"},es:{}};
 const q=s=>document.querySelectorAll(s);
 q('[data-t]').forEach(e=>T.es[e.dataset.t]=e.textContent);
@@ -160,5 +163,6 @@ if(!T[l]){l=(navigator.language||'es').slice(0,2).toLowerCase();if(l==='eu'||l==
 if(l!=='es')pon(l);
 }
 </script>
+<script src="cookies.js"></script>
 </body>
 </html>
