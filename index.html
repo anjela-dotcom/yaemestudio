@@ -95,7 +95,7 @@ nav a{padding:10px 12px;text-decoration:none;font-weight:600}nav a:hover{text-de
 <p class="g" data-t="v1">Tu rato libre cuenta. Y el suyo también.</p>
 <p data-t="v2">Tú te vas al gimnasio y tu pareja gana los puntos para su próximo plan. Pides tu rato, la otra persona responde «¡Vale!» y el medidor dice a quién le toca. También funciona en familia y en pisos compartidos.</p>
 <ul><li data-t="c1">Gratis</li><li data-t="c2">Sin registro</li><li data-t="c3">Español, inglés y francés</li></ul>
-<a class="boton" id="ir" href="https://vale.yaemestudio.com/conoce/" data-t="b2">Conocer Vale!</a>
+<a class="boton" id="ir" href="https://vale.yaemestudio.com/" data-t="b2">Conocer Vale!</a>
 <small data-t="v3">Pronto, en Google Play y App Store.</small>
 </div>
 <div class="dos"><div class="movil"><img data-i="pareja-gastar" src="img/pareja-gastar-es.webp" width="720" height="1558" loading="lazy" alt="Pantalla para elegir en qué gastar los puntos" data-a="a2"></div><div class="movil"><img data-i="pareja-valida" src="img/pareja-valida-es.webp" width="720" height="1558" loading="lazy" alt="Pantalla para responder a un vale" data-a="a3"></div></div>
@@ -155,7 +155,7 @@ const pon=l=>{
   q('[data-t]').forEach(e=>e.textContent=T[l][e.dataset.t]);
   q('[data-i]').forEach(e=>{e.src='img/'+e.dataset.i+'-'+l+'.webp';e.alt=T[l][e.dataset.a]});
   q('.idi button').forEach(b=>b.setAttribute('aria-pressed',b.lang===l));
-  document.getElementById('ir').href='https://vale.yaemestudio.com/conoce/'+(l==='es'?'':l+'/');
+  document.getElementById('ir').href='https://vale.yaemestudio.com/'+(l==='es'?'':l+'/');
 };
 q('.idi button').forEach(b=>b.onclick=()=>{pon(b.lang);try{localStorage.setItem('idioma',b.lang)}catch(e){}});
 let l;try{l=localStorage.getItem('idioma')}catch(e){}
